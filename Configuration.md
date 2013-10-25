@@ -4,7 +4,7 @@
 
 ```c#
 IronMqRestClient ironMq = IronSharp.IronMQ.Client.New(
-    token: "FE26F3RRum55845=", 
+    token: "Q-FE26F3RRum55845=", 
     projectId: "558455584555845",
     host: IronMqCloudHosts.RACKSPACE_ORD);
 ```
@@ -13,14 +13,20 @@ IronMqRestClient ironMq = IronSharp.IronMQ.Client.New(
 ```c#
 var config = new IronClientConfig
 {
-    Token = "FE26F3RRum55845=",
+    Token = "Q-FE26F3RRum55845=",
     ProjectId = "558455584555845",
 };
 
 IronMqRestClient ironMq = IronSharp.IronMQ.Client.New(config);
 ```
 
-NOTE: IronMQ is the only product that supports different hosts.
+### Option 3 - Using the Iron.json environment config model
+```c#
+IronMqRestClient ironMq = IronSharp.IronMQ.Client.New();
+```
+[How does the iron.json configuration work?](iron_dot_json)
+
+**NOTE:** IronMQ is the only product that supports different hosts.
 * **Amazon US East (default)**
 * Rackspace ORD (chicago)
 * ~~Rackspace DFW (dallas-fort worth)~~
