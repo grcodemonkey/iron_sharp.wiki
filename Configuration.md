@@ -24,7 +24,7 @@ IronMqRestClient ironMq = IronSharp.IronMQ.Client.New(config);
 ```c#
 IronMqRestClient ironMq = IronSharp.IronMQ.Client.New();
 ```
-[How does the iron.json configuration work?](iron_dot_json)
+[How does the iron.json configuration work?](wiki/iron_dot_json)
 
 **NOTE:** IronMQ is the only product that supports different hosts.
 * **Amazon US East (default)**
