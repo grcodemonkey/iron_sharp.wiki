@@ -30,6 +30,7 @@ IronMqRestClient ironMq = IronSharp.IronMQ.Client.New();
 ```c#
 IronMqRestClient ironMq = IronSharp.IronMQ.Client.New("development");
 ```
+[How do I specify the configuration for each environment?](iron_dot_json#ironjson-file-with-environment-names)
 
 **NOTE:** IronMQ is the only product that supports different hosts.
 * **Amazon US East (default)**
