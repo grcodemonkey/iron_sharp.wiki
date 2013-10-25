@@ -6,7 +6,7 @@
 ## Topics
 
 ### Core
-* [Configuring IronSharp](Configuration)
+* [Configuring IronSharp](wiki/Configuration)
 * [Serialization](Serialization)
   * [JSON](JSON)
 
