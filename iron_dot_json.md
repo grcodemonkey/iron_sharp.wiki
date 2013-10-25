@@ -1,6 +1,7 @@
 # IRON.JSON
 
-## TOC
+* Read the docs on [iron.io](http://dev.iron.io/mq/reference/configuration/)
+
 * File Layouts
   * [Basic](iron_dot_json#basic-ironjson-file)
   * [Product Specific Overrides](iron_dot_json#ironjson-file-with-product-override)
