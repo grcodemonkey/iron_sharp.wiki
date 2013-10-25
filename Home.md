@@ -10,7 +10,6 @@
 * [Configuring IronSharp](wiki/Configuration)
   * [iron.json](wiki/iron_dot_json)
 * [Serialization](wiki/Serialization)
-  * [JSON](wiki/JSON)
 
 ### IronMQ
 * [Message Queues](wiki/mq)  
