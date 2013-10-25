@@ -1,10 +1,16 @@
-* iron.json layouts
+# IRON.JSON
+
+## TOC
+* File Layouts
   * [Basic](iron_dot_json#basic-ironjson-file)
   * [Product Specific Overrides](iron_dot_json#ironjson-file-with-product-override)
   * [Storing Multiple Environments in one file](iron_dot_json#ironjson-file-with-environment-names)
-* iron.json file locations
-  * .iron.json(iron_dot_json#ironjson)
-  * iron.json(iron_dot_json#ironjson-app-settings) 
+
+* File Locations
+  * [.iron.json (Global Config)](iron_dot_json#ironjson)
+  * [iron.json (App Config)](iron_dot_json#ironjson-app-settings) 
+
+## File Layouts
 
 ### Basic iron.json file
 ```json
@@ -46,22 +52,33 @@
 }
 ```
 
+## File Locations
+
+
+
+***
 ### .iron.json 
+***
 
-.iron.json - The Global Config
+.iron.json - The Global Config  
 
-Place a file named .iron.json in your home directory
+Place a file named _.iron.json_ in your home directory (NOTE the leading ".")
 
-**How do I find my home directory**
-1. %userprofile$
+**How do I find my home directory?**  
+
+1. _%userprofile%_
 1. WIN+R, type ".", hit enter
 1. Usually here -> c:\users\{your_user_name}
 
+
+
+***
 ### iron.json app settings
+***
 
-Place a file named iron.json in the root of your application.
+Place a file named _iron.json_ in the root of your application.
 
-* For IIS this is the site root
-  * Add a forbidden handler to your web.config ```<add verb="*" path="iron.json" type="System.Web.HttpForbiddenHandler"/>``` to protect this file from being accessed.
+* For IIS websites this is the site root
+  * Be sure to add a **forbidden handler** to your web.config ```<add verb="*" path="iron.json" type="System.Web.HttpForbiddenHandler"/>``` to protect this file from being accessed.
 * For any *.exe application, this is the Executing Assembly directory
 * Any settings specified here will override any settings specified in the .iron.json file
