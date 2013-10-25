@@ -26,6 +26,11 @@ IronMqRestClient ironMq = IronSharp.IronMQ.Client.New();
 ```
 [How does the iron.json configuration work?](iron_dot_json)
 
+### Option 4 - Using the Iron.json environment config model with an environment name
+```c#
+IronMqRestClient ironMq = IronSharp.IronMQ.Client.New("development");
+```
+
 **NOTE:** IronMQ is the only product that supports different hosts.
 * **Amazon US East (default)**
 * Rackspace ORD (chicago)
