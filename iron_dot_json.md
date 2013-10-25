@@ -1,7 +1,7 @@
 * iron.json layouts
-  * [Basic](#basic-ironjson-file)
-  * [Product Specific Overrides](#ironjson-file-with-product-override)
-  * [Storing Multiple Environments in one file](#ironjson-file-with-environment-names)
+  * [Basic](.#basic-ironjson-file)
+  * [Product Specific Overrides](.#ironjson-file-with-product-override)
+  * [Storing Multiple Environments in one file](.#ironjson-file-with-environment-names)
 
 ### Basic iron.json file
 ```json
