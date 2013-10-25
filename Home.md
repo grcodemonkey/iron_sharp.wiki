@@ -7,6 +7,7 @@
 
 ### Core
 * [Configuring IronSharp](wiki/Configuration)
+  * [iron.json](wiki/iron_dot_json)
 * [Serialization](Serialization)
   * [JSON](JSON)
 
