@@ -26,7 +26,7 @@ IronMqRestClient ironMq = IronSharp.IronMQ.Client.New();
 ```
 [How does the iron.json configuration work?](iron_dot_json)
 
-### Option 4 - Using the Iron.json environment config model with an environment name
+### Option 4 - Specify an environment name
 ```c#
 IronMqRestClient ironMq = IronSharp.IronMQ.Client.New("development");
 ```
