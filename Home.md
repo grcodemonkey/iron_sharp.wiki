@@ -7,10 +7,10 @@
 
 ### Core
 * [Configuring IronSharp](config)
-  * Client Config(dot_net_config)
-  * iron.json(iron_dot_json)
-* [Serialization]
-  * JSON(json)
+  * [Client Config](dot_net_config)
+  * [iron.json](iron_dot_json)
+* [Serialization](serialization)
+  * [JSON](json)
 
 ### IronMQ
 * [Message Queues](mq)  
