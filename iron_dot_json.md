@@ -80,6 +80,6 @@ Place a file named _.iron.json_ in your home directory (NOTE the leading ".")
 Place a file named _iron.json_ in the root of your application.
 
 * For IIS websites this is the site root
-  * Be sure to add a **forbidden handler** to your web.config ```<add verb="*" path="iron.json" type="System.Web.HttpForbiddenHandler"/>``` to protect this file from being accessed.
 * For any *.exe application, this is the Executing Assembly directory
 * Any settings specified here will override any settings specified in the .iron.json file
+* You can call ```IronDotConfigManager.SetAppDirectory("path")``` to specify the directory for the _iron.json_ file.
