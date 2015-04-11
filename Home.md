@@ -31,7 +31,7 @@ Since most of the Iron.io examples are in Ruby, I tried to follow the same conve
 - [x] Implement all HTTP Rest Client APIs
 - [x] Publish Nuget packages
 - [x] Provide strong key signed assemblies in Nuget package
-- [ ] Unit Tests
+- [x] Task Async support
 - [ ] More detailed examples
-- [ ] Extra value serializers (MsgPack, ProtoBuf, etc...) 
+- [ ] IronMQ v3 support
 - [ ] **Any other suggestions?**
